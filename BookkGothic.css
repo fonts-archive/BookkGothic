@@ -6,7 +6,7 @@
     src: url('https://cdn.jsdelivr.net/gh/fonts-archive/BookkGothic/BookkGothic-Light.woff2') format('woff2'),
          url('https://cdn.jsdelivr.net/gh/fonts-archive/BookkGothic/BookkGothic-Light.woff') format('woff'),
          url('https://cdn.jsdelivr.net/gh/fonts-archive/BookkGothic/BookkGothic-Light.otf') format('opentype'),
-         url('https://cdn.jsdelivr.net/gh/fonts-archive/BookkGothic/BookkGothic-Light.ttr') format('truetype');
+         url('https://cdn.jsdelivr.net/gh/fonts-archive/BookkGothic/BookkGothic-Light.ttf') format('truetype');
 }
 @font-face {
     font-family: 'Bookk Gothic';
